@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishara | تعلم لغة الإشارة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#174c70">
+</head>
+<body>
+
+    <!-- شاشة البداية -->
+    <div id="splash">
+        <div class="splash-inner">
+            <div class="splash-logo"><img src="icons/icon-192.png" alt="إشارة"></div>
+            <h1>إشارة</h1>
+            <p>لغة الإشارة تجمعنا</p>
+        </div>
+    </div>
+
+
+    <!-- القائمة الرئيسية -->
+    <header>
+        <h1>Ishara | إشارة</h1>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="letters.html">تعلم الحروف</a>
+            <a href="#words">الكلمات والجمل</a>
+            <a href="#quiz">الاختبارات</a>
+            <a href="#about">عن التطبيق</a>
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+                <span class="welcome">مرحبًا بك في عالم إشارة</span>
+
+                <h2>
+                    عالم جديد يبدأ بإشارة!
+                </h2>
+
+                <p>
+                    تعلم لغة الإشارة بطريقة سهلة وممتعة،
+                    واكتشف عالمًا جديدًا من التواصل مع الآخرين.
+                </p>
+
+                <a href="#letters" class="main-button">
+                    ابدأ التعلم الآن
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <div class="hand-circle">
+                    <span>🤟</span>
+                </div>
+                <h3>لغة الإشارة تجمعنا</h3>
+                <p>تواصل بلا حدود</p>
+            </div>
+
+        </section>
+
+        <!-- أقسام التطبيق -->
+        <section class="courses" id="letters">
+
+            <div class="section-title">
+                <h2>اكتشف أقسام التعلم</h2>
+                <p>اختر القسم الذي تريد البدء به</p>
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="card-icon">🤟</div>
+                    <h3>تعلم الحروف</h3>
+                    <p>
+                        تعرف على حروف لغة الإشارة
+                        وتعلم كيفية التعبير عنها.
+                    </p>
+                   <a href="letters.html">ابدأ التعلم</a>
+                </div>
+
+                <div class="card" id="words">
+                    <div class="card-icon">💬</div>
+                    <h3>الكلمات والجمل</h3>
+                    <p>
+                        تعلم الإشارات المستخدمة
+                        في الكلمات والعبارات اليومية.
+                    </p>
+                   <a href="words.html">اكتشف المزيد</a>
+                </div>
+
+                <div class="card" id="quiz">
+                    <div class="card-icon">📝</div>
+                    <h3>اختبر معلوماتك</h3>
+                    <p>
+                        اختبر ما تعلمته من خلال
+                        مجموعة من الأسئلة التفاعلية.
+                    </p>
+<a href="quiz.html">ابدأ الاختبار</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- عن التطبيق -->
+        <section class="about" id="about">
+            <h2>عن تطبيق إشارة</h2>
+            <p>
+                إشارة هو تطبيق تعليمي يهدف إلى نشر
+                ثقافة لغة الإشارة وتسهيل تعلمها،
+                من خلال الحروف والكلمات والفيديوهات
+                والأنشطة التعليمية التفاعلية.
+            </p>
+
+            <div class="credits">
+                <div class="credit-row"><span>إعداد</span><strong>مصطفي سامي قميحه</strong></div>
+                <div class="credit-row"><span>إشراف</span><strong>د. اسلام قنديل</strong></div>
+                <div class="credit-row"><span>الكلية</span><strong>تربية نوعية - جامعة المنوفية</strong></div>
+                <div class="credit-row"><span>القسم</span><strong>تكنولوجيا</strong></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- نهاية الصفحة -->
+    <footer>
+        <p>© 2026 Ishara - جميع الحقوق محفوظة</p>
+        <p>كل إشارة حكاية، وكل تواصل بداية.</p>
+        <p>إعداد: مصطفي سامي قميحه - إشراف: د. اسلام قنديل</p>
+    </footer>
+
+    <script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(function() {
+                console.log("Ishara is ready offline!");
+            })
+            .catch(function(error) {
+                console.log("Service Worker Error:", error);
+            });
+    });
+}
+</script>
+
+    <!-- أيقونة اتصل بنا -->
+    <a class="contact-fab" href="tel:01060494406" aria-label="اتصل بنا" title="اتصل بنا">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+
+    <script>
+    window.addEventListener("load", function () {
+        var splash = document.getElementById("splash");
+        if (!splash) return;
+        setTimeout(function () {
+            splash.classList.add("hide");
+            setTimeout(function () { splash.style.display = "none"; }, 700);
+        }, 3000);
+    });
+    </script>
+</body>
+</html>

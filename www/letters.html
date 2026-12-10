@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم الحروف | Ishara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#174c70">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ishara | إشارة</h1>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="letters.html">تعلم الحروف</a>
+            <a href="#alphabet">الحروف العربية</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="letters-hero">
+            <h2>تعلم حروف لغة الإشارة المصرية</h2>
+
+            <p>
+                ابدأ رحلتك في تعلم الحروف العربية
+                وتعرف على طريقة التعبير عنها بلغة الإشارة.
+            </p>
+        </section>
+
+        <section class="alphabet" id="alphabet">
+
+            <div class="section-title">
+                <h2>الحروف العربية</h2>
+                <p>اختر الحرف الذي تريد تعلمه</p>
+            </div>
+
+            <div class="letters-grid">
+
+                <button class="letter-card" onclick="showLetter('أ')">أ</button>
+                <button class="letter-card" onclick="showLetter('ب')">ب</button>
+                <button class="letter-card" onclick="showLetter('ت')">ت</button>
+                <button class="letter-card" onclick="showLetter('ث')">ث</button>
+                <button class="letter-card" onclick="showLetter('ج')">ج</button>
+                <button class="letter-card" onclick="showLetter('ح')">ح</button>
+                <button class="letter-card" onclick="showLetter('خ')">خ</button>
+                <button class="letter-card" onclick="showLetter('د')">د</button>
+                <button class="letter-card" onclick="showLetter('ذ')">ذ</button>
+                <button class="letter-card" onclick="showLetter('ر')">ر</button>
+                <button class="letter-card" onclick="showLetter('ز')">ز</button>
+                <button class="letter-card" onclick="showLetter('س')">س</button>
+                <button class="letter-card" onclick="showLetter('ش')">ش</button>
+                <button class="letter-card" onclick="showLetter('ص')">ص</button>
+                <button class="letter-card" onclick="showLetter('ض')">ض</button>
+                <button class="letter-card" onclick="showLetter('ط')">ط</button>
+                <button class="letter-card" onclick="showLetter('ظ')">ظ</button>
+                <button class="letter-card" onclick="showLetter('ع')">ع</button>
+                <button class="letter-card" onclick="showLetter('غ')">غ</button>
+                <button class="letter-card" onclick="showLetter('ف')">ف</button>
+                <button class="letter-card" onclick="showLetter('ق')">ق</button>
+                <button class="letter-card" onclick="showLetter('ك')">ك</button>
+                <button class="letter-card" onclick="showLetter('ل')">ل</button>
+                <button class="letter-card" onclick="showLetter('م')">م</button>
+                <button class="letter-card" onclick="showLetter('ن')">ن</button>
+                <button class="letter-card" onclick="showLetter('هـ')">هـ</button>
+                <button class="letter-card" onclick="showLetter('و')">و</button>
+                <button class="letter-card" onclick="showLetter('ي')">ي</button>
+
+            </div>
+
+            <div id="letter-result" class="letter-result">
+    <h3>اختر حرفًا للبدء</h3>
+    <p>ستظهر هنا معلومات الحرف الذي اخترته.</p>
+
+    <div class="sign-image">
+        <p>صورة الإشارة ستظهر هنا</p>
+    </div>
+
+    
+</div>
+</div>
+        </section>
+
+    </main>
+<section class="all-letters-video">
+    <h2>تعلم الحروف الأبجدية بالكامل</h2>
+    <p>شاهد الفيديو للتعرف على الحروف بلغة الإشارة المصرية.</p>
+
+    <video controls width="100%">
+        <source src="./video_2026-11-29_16-41-25.mp4" type="video/mp4">
+        المتصفح لا يدعم تشغيل الفيديو.
+    </video>
+</section>
+    <footer>
+        <p>© 2026 Ishara - تعلم لغة الإشارة المصرية</p>
+    </footer>
+
+    <script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js");
+    });
+}
+</script>
+
+    <!-- أيقونة اتصل بنا -->
+    <a class="contact-fab" href="tel:01060494406" aria-label="اتصل بنا" title="اتصل بنا">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+</body>
+</html>

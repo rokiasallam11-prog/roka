@@ -1,0 +1,11 @@
+{
+  "appId": "com.rokiasallam.isharaa",
+  "appName": "إشارة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f4f8fb"
+  }
+}
