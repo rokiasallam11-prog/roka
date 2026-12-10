@@ -1,5 +1,4 @@
-# ملف بناء تطبيق «إشارة» على Codemagic
-# لازم يكون في جذر الريبو (جنب package.json و www/)
+
 workflows:
   android-release:
     name: Ishara APK
@@ -13,17 +12,18 @@ workflows:
         script: |
           set -e
           if [ -f package-lock.json ]; then npm ci; else npm install; fi
-      - name: Sync Capacitor (www into android/)
+      - name: Sync Capacitor
         script: |
           set -e
           npx cap sync android
-      - name: Make sure Android SDK 35 is available
+      - name: Android SDK 35
         script: |
           sdkmanager "platforms;android-35" "build-tools;35.0.0" || true
       - name: Build release APK
         script: |
           set -e
           cd android
+          cp ../gradle.properties ../settings.gradle ../variables.gradle ../gradlew ../gradlew.bat . 2>/dev/null || true
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon --stacktrace
     artifacts:
